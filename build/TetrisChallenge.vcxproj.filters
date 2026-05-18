@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="E:\BSSE-AUI\6A\PF\FSP_EASY\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="E:\BSSE-AUI\6A\PF\FSP_EASY\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{C168F8A8-3E8A-3EF9-89E4-694C9BE4659D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

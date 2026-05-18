@@ -1,0 +1,10 @@
+^E:\BSSE-AUI\6A\PF\FSP_EASY\BUILD\CMAKEFILES\655283E4F5D477AEB92F20894D79D8E2\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/BSSE-AUI/6A/PF/FSP_EASY -BE:/BSSE-AUI/6A/PF/FSP_EASY/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file E:/BSSE-AUI/6A/PF/FSP_EASY/build/TetrisChallenge.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
